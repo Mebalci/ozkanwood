@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:24:11.288831",
+  "updatedAt": "2026-11-29T11:34:04.299591",
   "products": [
     {
       "id": "618dbe080d6d30ae3123a4cd57f23474",
@@ -135,7 +135,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı mercan-aski dir.; Ürünün rengi Antrasit dir.; Ürünün Ölçüsü Askı dir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 292.9,
       "salePrice": 189.9,
-      "quantity": 9963,
+      "quantity": 9958,
       "images": [
         "https://cdn.dsmcdn.com/ty2024/prod/QC_ENRICHMENT/20261116/21/5149adf6-4944-3a1b-afac-aba0be8e5b06/1_org_zoom.jpg"
       ],
@@ -163,7 +163,7 @@
       "description": "Defne çift kollu plastik mobilya askılığı, Beyaz.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Model: Defne.; Renk: Beyaz.; Malzeme: Plastik.; ; Sert plastik yapıdadır.; Yüzeyi parlak ve pürüzsüzdür.; ; İki kollu, yuvarlatılmış uçlu U formu vardır.; Ceket, çanta, atkı, havlu ve anahtar asmak için uygundur.; ; Ölçüler: yükseklik 7 cm, genişlik 6,5 cm, çıkıntı 3,2 cm.; Montaj plakası 4 cm genişliğindedir.; ; Montaj plakasında iki vida deliği vardır.; Delikler arası mesafe 3,2 cm'dir.; ; Antre, vestiyer, yatak odası, banyo, çocuk odası, dolap kapısı ve duvarda kullanılabilir.; ; Temizlik için nemli bez yeterlidir.; Çamaşır suyu ve sert deterjan kullanmayın.; ; Ürün birden fazla renkte satılır.; Siparişte rengi seçin.",
       "price": 62.9,
       "salePrice": 62.9,
-      "quantity": 10000,
+      "quantity": 9996,
       "images": [
         "https://cdn.dsmcdn.com/ty1685/prod/QC/20250524/20/e763f7ea-4950-3e7b-b951-2643ff5f24f9/1_org_zoom.jpg"
       ],
@@ -311,20 +311,6 @@
       "url": "https://www.trendyol.com/yc-dekor/mercan-mat-altin-ku-c-u-k-aski-lu-ks-vestiyer-askisi-dolap-askilik-duvar-askilig-i-portmanto-aski-p-1207391281?merchantId=254250&filterOverPriceListings=false"
     },
     {
-      "id": "028570c362eaf6dab933b85027a645c4",
-      "title": "Titan Altın Askı, Lüks Vestiyer Askısı, Dolap Askılık, Duvar Askılığı, Portmanto Askı",
-      "brand": "Yc Dekor",
-      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı fulya-aski dir.; Ürünün rengi Altın dir.; Ürünün Ölçüsü Askı dir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
-      "price": 301.9,
-      "salePrice": 200.9,
-      "quantity": 9988,
-      "images": [
-        "https://cdn.dsmcdn.com/ty1574/prod/QC/20240928/00/ec8749de-82a7-3264-82bb-c340a62ba1a8/1_org_zoom.jpg"
-      ],
-      "category": "Vestiyer Askısı",
-      "url": "https://www.trendyol.com/yc-dekor/titan-altin-aski-lu-ks-vestiyer-askisi-dolap-askilik-duvar-askilig-i-portmanto-aski-p-1207391192?merchantId=254250&filterOverPriceListings=false"
-    },
-    {
       "id": "c8ecf045d29411b747b1d8422f72c279",
       "title": "Tomris Altın Küçük Askı, Lüks Vestiyer Askısı, Dolap Askılık, Duvar Askılığı, Portmanto Askı",
       "brand": "Yc Dekor",
@@ -337,6 +323,20 @@
       ],
       "category": "Vestiyer Askısı",
       "url": "https://www.trendyol.com/yc-dekor/tomris-altin-ku-c-u-k-aski-lu-ks-vestiyer-askisi-dolap-askilik-duvar-askilig-i-portmanto-aski-p-1207391211?merchantId=254250&filterOverPriceListings=false"
+    },
+    {
+      "id": "028570c362eaf6dab933b85027a645c4",
+      "title": "Titan Altın Askı, Lüks Vestiyer Askısı, Dolap Askılık, Duvar Askılığı, Portmanto Askı",
+      "brand": "Yc Dekor",
+      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı fulya-aski dir.; Ürünün rengi Altın dir.; Ürünün Ölçüsü Askı dir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
+      "price": 301.9,
+      "salePrice": 200.9,
+      "quantity": 9984,
+      "images": [
+        "https://cdn.dsmcdn.com/ty1574/prod/QC/20240928/00/ec8749de-82a7-3264-82bb-c340a62ba1a8/1_org_zoom.jpg"
+      ],
+      "category": "Vestiyer Askısı",
+      "url": "https://www.trendyol.com/yc-dekor/titan-altin-aski-lu-ks-vestiyer-askisi-dolap-askilik-duvar-askilig-i-portmanto-aski-p-1207391192?merchantId=254250&filterOverPriceListings=false"
     },
     {
       "id": "ab982c119bcbf4e4aec70e2d6ea322b7",
@@ -821,7 +821,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı armada-port dir.; Ürünün rengi Krom dir.; Ürünün Ölçüsü Portmanto dir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 198.9,
       "salePrice": 114.9,
-      "quantity": 10000,
+      "quantity": 9998,
       "images": [
         "https://cdn.dsmcdn.com/ty1582/prod/QC/20241011/00/5cad4de2-617c-34ab-99b7-e9191092061e/1_org_zoom.jpg"
       ],
@@ -1227,7 +1227,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün malzemeden imal edilmiştir.; Ürünün Model Adı dir.; Ürünün rengi dir.; Ürünün Ölçüsü dir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 227.9,
       "salePrice": 132.9,
-      "quantity": 9910,
+      "quantity": 9900,
       "images": [
         "https://cdn.dsmcdn.com/ty2025/prod/QC_ENRICHMENT/20261116/21/b602578c-5e77-32d3-b55f-1faf4badf71c/1_org_zoom.jpg"
       ],
@@ -1325,7 +1325,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün malzemeden imal edilmiştir.; Ürünün Model Adı dir.; Ürünün rengi dir.; Ürünün Ölçüsü dir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 285.9,
       "salePrice": 193.9,
-      "quantity": 9990,
+      "quantity": 9983,
       "images": [
         "https://cdn.dsmcdn.com/ty2024/prod/QC_ENRICHMENT/20261116/21/004fb6e9-8bed-3593-a630-dcf6641a8ded/1_org_zoom.jpg"
       ],
@@ -1381,7 +1381,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı lotus-port dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü Portmanto dir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 249.9,
       "salePrice": 190.9,
-      "quantity": 9997,
+      "quantity": 9994,
       "images": [
         "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/faedf31f-6d45-3167-8fd6-9f4f7adde8ad/1_org_zoom.jpg"
       ],
@@ -1465,7 +1465,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün malzemeden imal edilmiştir.; Ürünün Model Adı dir.; Ürünün rengi dir.; Ürünün Ölçüsü dir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 224.9,
       "salePrice": 149.9,
-      "quantity": 9940,
+      "quantity": 9930,
       "images": [
         "https://cdn.dsmcdn.com/ty2025/prod/QC_ENRICHMENT/20261116/22/f75e6922-1186-3420-8c8a-7130fb8bcbcd/1_org_zoom.jpg"
       ],
@@ -1493,7 +1493,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı narin dir.; Ürünün rengi Bronz dir.; Ürünün Ölçüsü 96 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 206.9,
       "salePrice": 151.9,
-      "quantity": 10000,
+      "quantity": 9983,
       "images": [
         "https://cdn.dsmcdn.com/ty2024/prod/QC_ENRICHMENT/20261116/21/e6bb7443-0d21-3bcc-88a1-3128f93de200/1_org_zoom.jpg"
       ],
@@ -1507,7 +1507,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı narin dir.; Ürünün rengi Mat Altın dir.; Ürünün Ölçüsü 128 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 212.9,
       "salePrice": 132.9,
-      "quantity": 9978,
+      "quantity": 9972,
       "images": [
         "https://cdn.dsmcdn.com/ty2024/prod/QC_ENRICHMENT/20261116/21/968da545-5cdc-31bb-b732-2a3a2408bcc2/1_org_zoom.jpg"
       ],
@@ -1848,7 +1848,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı misket dir.; Ürünün rengi Antik Sarı dir.; Ürünün Ölçüsü Tek Delikli dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 197.9,
       "salePrice": 107.9,
-      "quantity": 9958,
+      "quantity": 9956,
       "images": [
         "https://cdn.dsmcdn.com/ty1965/prod/QC_PREP/20260928/12/52547901-cf16-3b4e-b86d-15bda69b075a/1_org_zoom.jpg"
       ],
@@ -2169,7 +2169,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı midye dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü 96 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 230.9,
       "salePrice": 155.9,
-      "quantity": 35,
+      "quantity": 15,
       "images": [
         "https://cdn.dsmcdn.com/ty1966/prod/QC_ENRICHMENT/20260930/10/d551cbba-2d82-3025-9e9a-3a22aad64e16/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1965/prod/QC_ENRICHMENT/20260930/10/0ff71274-faf5-346c-a798-8554df5ad445/1_org_zoom.jpg",
@@ -2428,20 +2428,6 @@
       "url": "https://www.trendyol.com/yc-dekor/asel-i-nox-224-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076944?merchantId=254250&filterOverPriceListings=false"
     },
     {
-      "id": "978df138ff72242296e714b7065b59dd",
-      "title": "Hüma Mat Altın 320 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
-      "brand": "Yc Dekor",
-      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı huma dir.; Ürünün rengi Mat Altın dir.; Ürünün Ölçüsü 320 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
-      "price": 380.9,
-      "salePrice": 380.9,
-      "quantity": 9979,
-      "images": [
-        "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/3bf8aa26-1451-3a46-be98-2222004a9586/1_org_zoom.jpg"
-      ],
-      "category": "Mobilya Kulpu",
-      "url": "https://www.trendyol.com/yc-dekor/hu-ma-mat-altin-320-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076934?merchantId=254250&filterOverPriceListings=false"
-    },
-    {
       "id": "edc3f1101a7f89abda28ec0d0f9f8cf3",
       "title": "Roma Krom 96 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
       "brand": "Yc Dekor",
@@ -2460,6 +2446,20 @@
       ],
       "category": "Mobilya Kulpu",
       "url": "https://www.trendyol.com/yc-dekor/roma-krom-96-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076941?merchantId=254250&filterOverPriceListings=false"
+    },
+    {
+      "id": "978df138ff72242296e714b7065b59dd",
+      "title": "Hüma Mat Altın 320 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
+      "brand": "Yc Dekor",
+      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı huma dir.; Ürünün rengi Mat Altın dir.; Ürünün Ölçüsü 320 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
+      "price": 380.9,
+      "salePrice": 380.9,
+      "quantity": 9969,
+      "images": [
+        "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/3bf8aa26-1451-3a46-be98-2222004a9586/1_org_zoom.jpg"
+      ],
+      "category": "Mobilya Kulpu",
+      "url": "https://www.trendyol.com/yc-dekor/hu-ma-mat-altin-320-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076934?merchantId=254250&filterOverPriceListings=false"
     },
     {
       "id": "b1d601cb5cc589a5a9c78cf1d825fdb2",
@@ -2530,6 +2530,20 @@
       "url": "https://www.trendyol.com/yc-dekor/midye-antik-gu-mu-s-du-g-me-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-35-mm-c-ap-p-1206076933?merchantId=254250&filterOverPriceListings=false"
     },
     {
+      "id": "cd5cc455807789bcd6783a77d69342e3",
+      "title": "Kardelen Antik Bakır 128 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
+      "brand": "Yc Dekor",
+      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı kardelen dir.; Ürünün rengi Antik Bakır dir.; Ürünün Ölçüsü 128 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
+      "price": 154.44,
+      "salePrice": 154.44,
+      "quantity": 9954,
+      "images": [
+        "https://cdn.dsmcdn.com/ty1966/prod/QC_PREP/20260928/04/10bddab6-9df3-39df-aa83-fdb8f0b53cf4/1_org_zoom.jpg"
+      ],
+      "category": "Mobilya Kulpu",
+      "url": "https://www.trendyol.com/yc-dekor/kardelen-antik-bakir-128-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076930?merchantId=254250&filterOverPriceListings=false"
+    },
+    {
       "id": "180363539e1f37901b180f9a8ff5e24b",
       "title": "Midye Siyah 64 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
       "brand": "Yc Dekor",
@@ -2546,20 +2560,6 @@
       ],
       "category": "Mobilya Kulpu",
       "url": "https://www.trendyol.com/yc-dekor/midye-siyah-64-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076927?merchantId=254250&filterOverPriceListings=false"
-    },
-    {
-      "id": "cd5cc455807789bcd6783a77d69342e3",
-      "title": "Kardelen Antik Bakır 128 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
-      "brand": "Yc Dekor",
-      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı kardelen dir.; Ürünün rengi Antik Bakır dir.; Ürünün Ölçüsü 128 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
-      "price": 154.44,
-      "salePrice": 154.44,
-      "quantity": 9968,
-      "images": [
-        "https://cdn.dsmcdn.com/ty1966/prod/QC_PREP/20260928/04/10bddab6-9df3-39df-aa83-fdb8f0b53cf4/1_org_zoom.jpg"
-      ],
-      "category": "Mobilya Kulpu",
-      "url": "https://www.trendyol.com/yc-dekor/kardelen-antik-bakir-128-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076930?merchantId=254250&filterOverPriceListings=false"
     },
     {
       "id": "533c4d75e9b92097c7f5da92a14a2438",
@@ -2585,7 +2585,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı hilal dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü 128 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 311.9,
       "salePrice": 258.9,
-      "quantity": 9984,
+      "quantity": 9983,
       "images": [
         "https://cdn.dsmcdn.com/ty1552/prod/QC/20240917/16/a242cf03-8d61-39cd-95c2-027f4cbafce7/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/5f1b124b-b790-374b-ba01-7f80d6db304a/1_org_zoom.jpg"
@@ -2917,7 +2917,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı roma dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü 192 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 150.34,
       "salePrice": 150.34,
-      "quantity": 10000,
+      "quantity": 9990,
       "images": [
         "https://cdn.dsmcdn.com/ty1968/prod/QC_ENRICHMENT/20261005/14/5b0c4fdb-f2fa-3e0c-abc7-ab194e73ff1e/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1969/prod/QC_ENRICHMENT/20261005/14/5d83060e-2cc5-31b6-b796-1aa8511fa9d2/1_org_zoom.jpg",
@@ -3057,7 +3057,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı hilal dir.; Ürünün rengi Altın dir.; Ürünün Ölçüsü 224 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 440.9,
       "salePrice": 316.9,
-      "quantity": 8,
+      "quantity": 0,
       "images": [
         "https://cdn.dsmcdn.com/ty1980/prod/QC_ENRICHMENT/20261016/13/8c9b6134-f0a2-39cc-bfc9-ac23e7952df1/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/7fefac45-7a18-3671-8d2c-4384dc1414ee/1_org_zoom.jpg",
@@ -3232,7 +3232,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı narin dir.; Ürünün rengi Altın dir.; Ürünün Ölçüsü 224 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 359.9,
       "salePrice": 247.9,
-      "quantity": 9967,
+      "quantity": 9961,
       "images": [
         "https://cdn.dsmcdn.com/ty2025/prod/QC_ENRICHMENT/20261116/21/19457720-ef51-3fd4-a277-3edfcbda3a0a/1_org_zoom.jpg"
       ],
@@ -3246,7 +3246,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı midye dir.; Ürünün rengi Mat Altın dir.; Ürünün Ölçüsü 64 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 233.9,
       "salePrice": 174.9,
-      "quantity": 9935,
+      "quantity": 9933,
       "images": [
         "https://cdn.dsmcdn.com/ty1969/prod/QC_ENRICHMENT/20261003/14/2e2fe225-d84c-39e7-91ec-30c506c4aaa1/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1968/prod/QC_ENRICHMENT/20261003/14/67a3a9d4-9572-31c9-8f32-e81bf239cde4/1_org_zoom.jpg",
@@ -3264,7 +3264,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı midye dir.; Ürünün rengi Antik Sarı dir.; Ürünün Ölçüsü Tek Delikli dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 165.9,
       "salePrice": 118.9,
-      "quantity": 9862,
+      "quantity": 9853,
       "images": [
         "https://cdn.dsmcdn.com/ty1967/prod/QC_PREP/20260928/12/abb66dc6-12b5-3745-9bfe-d0f48bbeaf49/1_org_zoom.jpg"
       ],
@@ -3414,7 +3414,7 @@
       "description": "Asel Mat Altın 320 mm mobilya kulpu.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Düz, ince hatlı ve köşeli tasarımı modern mobilyalara sade bir görünüm verir.; ; Malzeme: Metal.; ; Renk seçenekleri: İnox, Mat Altın, Siyah.; Mat yüzeyi beyaz, açık ve koyu tonlu kapaklarla uyum sağlar.; ; Çift vida delikli kulptur.; Ölçü, iki vida deliğinin merkezleri arasındaki mesafedir: 320 mm = 32 cm.; Toplam boy değildir.; ; Doğru ölçü için mevcut kulbun iki vida deliği arasını, cetvelin 0 noktasından başlayarak ölçün.; ; Mutfak dolabı, çekmece, gardrop, komodin ve banyo dolabı kapaklarında kullanılabilir.; ; Temizlik için yalnızca nemli bez kullanın.; Çamaşır suyu, deterjan ve tuz ruhu kaplamaya zarar verir.",
       "price": 333.9,
       "salePrice": 245.9,
-      "quantity": 9990,
+      "quantity": 9978,
       "images": [
         "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/203a99a6-0704-32af-b461-5286e0344507/1_org_zoom.jpg"
       ],
@@ -3503,7 +3503,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı midye dir.; Ürünün rengi Antik Bakır dir.; Ürünün Ölçüsü 160 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 356.9,
       "salePrice": 236.9,
-      "quantity": 9980,
+      "quantity": 9976,
       "images": [
         "https://cdn.dsmcdn.com/ty1970/prod/QC_ENRICHMENT/20261003/14/bdf9a31f-39d3-3b30-bd90-fb22d543cc13/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1968/prod/QC_ENRICHMENT/20261003/14/cc2ee804-affa-3f4a-a187-809aae7f32b1/1_org_zoom.jpg",
@@ -3662,7 +3662,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı roma dir.; Ürünün rengi Mat Altın dir.; Ürünün Ölçüsü 192 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 293.9,
       "salePrice": 216.9,
-      "quantity": 9979,
+      "quantity": 9980,
       "images": [
         "https://cdn.dsmcdn.com/ty1969/prod/QC_ENRICHMENT/20261005/14/8ad45dd9-5366-3a28-ac3a-9947bfc91013/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1968/prod/QC_ENRICHMENT/20261005/14/35984c49-34ca-37df-9d4b-aa687b6e97a7/1_org_zoom.jpg",
@@ -3818,7 +3818,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı midye dir.; Ürünün rengi Antik Bakır dir.; Ürünün Ölçüsü 128 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 292.9,
       "salePrice": 218.9,
-      "quantity": 9992,
+      "quantity": 9991,
       "images": [
         "https://cdn.dsmcdn.com/ty1968/prod/QC_ENRICHMENT/20261003/14/3ccc0c07-dc71-39ad-ae68-a95bb3d27225/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1969/prod/QC_ENRICHMENT/20261003/14/35c064a0-3732-301e-8077-75ad8143b9df/1_org_zoom.jpg",
@@ -4118,7 +4118,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı rustiksarkac dir.; Ürünün rengi Antik Bakır dir.; Ürünün Ölçüsü Tek Delikli dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 211.9,
       "salePrice": 111.9,
-      "quantity": 9973,
+      "quantity": 9971,
       "images": [
         "https://cdn.dsmcdn.com/ty1571/prod/QC/20240926/12/c7fa0c46-6eed-321f-ad27-dd72bbaf748e/1_org_zoom.jpg"
       ],
@@ -4168,6 +4168,20 @@
       "url": "https://www.trendyol.com/yc-dekor/apex-rose-192-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076659?merchantId=254250&filterOverPriceListings=false"
     },
     {
+      "id": "e62c7f9d31eb18054080f758fd37ea68",
+      "title": "Yaprak Antik Sarı 32 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
+      "brand": "Yc Dekor",
+      "description": "Yaprak Antik Sarı 32 mm mobilya kulpu.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Yaprak gibi eğimli, yarım ay formlu tasarımı dolap ve çekmecelere sade, dekoratif bir görünüm verir.; ; İçi çukur formu parmağın rahatça girmesini sağlar, açıp kapatmayı kolaylaştırır.; ; Country, klasik ve modern mutfak kapaklarıyla uyum sağlar.; ; Malzeme: Metal.; ; Renk seçenekleri: Antik Bakır, Antik Sarı, Altın, Krom, Siyah.; ; Ölçü seçenekleri: 32 mm ve 96 mm.; ; Çift vida delikli kulptur.; Ölçü, iki vida deliğinin merkezleri arasındaki mesafedir; toplam boy değildir.; 32 mm = 3,2 cm.; ; Doğru ölçü için mevcut kulbun iki vida deliği arasını, cetvelin 0 noktasından başlayarak ölçün.; ; Mutfak dolabı, çekmece, komodin, banyo dolabı ve şifonyer kapaklarında kullanılabilir.; ; Temizlik için yalnızca nemli bez kullanın.; Çamaşır suyu, deterjan ve tuz ruhu kaplamaya zarar verir.",
+      "price": 231.9,
+      "salePrice": 145.9,
+      "quantity": 14,
+      "images": [
+        "https://cdn.dsmcdn.com/ty1966/prod/QC_PREP/20260928/04/2e716f5f-1549-34ff-a0f3-5187c633773f/1_org_zoom.jpg"
+      ],
+      "category": "Mobilya Kulpu",
+      "url": "https://www.trendyol.com/yc-dekor/yaprak-antik-sari-32-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076655?merchantId=254250&filterOverPriceListings=false"
+    },
+    {
       "id": "7712227e526c669e6e8b9aa46e82026d",
       "title": "Halka Sarkaç Antik Bakır Düğme Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
       "brand": "Yc Dekor",
@@ -4180,20 +4194,6 @@
       ],
       "category": "Mobilya Kulpu",
       "url": "https://www.trendyol.com/yc-dekor/halka-sarkac-antik-bakir-du-g-me-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076656?merchantId=254250&filterOverPriceListings=false"
-    },
-    {
-      "id": "e62c7f9d31eb18054080f758fd37ea68",
-      "title": "Yaprak Antik Sarı 32 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
-      "brand": "Yc Dekor",
-      "description": "Yaprak Antik Sarı 32 mm mobilya kulpu.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Yaprak gibi eğimli, yarım ay formlu tasarımı dolap ve çekmecelere sade, dekoratif bir görünüm verir.; ; İçi çukur formu parmağın rahatça girmesini sağlar, açıp kapatmayı kolaylaştırır.; ; Country, klasik ve modern mutfak kapaklarıyla uyum sağlar.; ; Malzeme: Metal.; ; Renk seçenekleri: Antik Bakır, Antik Sarı, Altın, Krom, Siyah.; ; Ölçü seçenekleri: 32 mm ve 96 mm.; ; Çift vida delikli kulptur.; Ölçü, iki vida deliğinin merkezleri arasındaki mesafedir; toplam boy değildir.; 32 mm = 3,2 cm.; ; Doğru ölçü için mevcut kulbun iki vida deliği arasını, cetvelin 0 noktasından başlayarak ölçün.; ; Mutfak dolabı, çekmece, komodin, banyo dolabı ve şifonyer kapaklarında kullanılabilir.; ; Temizlik için yalnızca nemli bez kullanın.; Çamaşır suyu, deterjan ve tuz ruhu kaplamaya zarar verir.",
-      "price": 231.9,
-      "salePrice": 145.9,
-      "quantity": 30,
-      "images": [
-        "https://cdn.dsmcdn.com/ty1966/prod/QC_PREP/20260928/04/2e716f5f-1549-34ff-a0f3-5187c633773f/1_org_zoom.jpg"
-      ],
-      "category": "Mobilya Kulpu",
-      "url": "https://www.trendyol.com/yc-dekor/yaprak-antik-sari-32-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076655?merchantId=254250&filterOverPriceListings=false"
     },
     {
       "id": "89028c887576796adae0aacf2a2757ab",
@@ -4629,7 +4629,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı narin dir.; Ürünün rengi Altın dir.; Ürünün Ölçüsü 128 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 242.9,
       "salePrice": 132.9,
-      "quantity": 9959,
+      "quantity": 9956,
       "images": [
         "https://cdn.dsmcdn.com/ty2025/prod/QC_ENRICHMENT/20261116/21/19457720-ef51-3fd4-a277-3edfcbda3a0a/1_org_zoom.jpg"
       ],
@@ -4872,7 +4872,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı kalınyay dir.; Ürünün rengi Krom dir.; Ürünün Ölçüsü 96 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 118.8,
       "salePrice": 118.8,
-      "quantity": 10000,
+      "quantity": 9994,
       "images": [
         "https://cdn.dsmcdn.com/ty1966/prod/QC_PREP/20260928/04/5fc9a8ac-4328-37c5-b671-9791bf28d77f/1_org_zoom.jpg"
       ],
@@ -4886,7 +4886,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı hilal dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü 160 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 370.9,
       "salePrice": 313.9,
-      "quantity": 9998,
+      "quantity": 9997,
       "images": [
         "https://cdn.dsmcdn.com/ty1594/prod/QC/20241028/20/85bf402c-163c-38a0-b828-ef7cde68c4af/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/34756ddc-cafe-3a7d-9a2e-5f01cd314209/1_org_zoom.jpg"
@@ -5027,7 +5027,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı midye dir.; Ürünün rengi Altın dir.; Ürünün Ölçüsü 96 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 284.9,
       "salePrice": 204.9,
-      "quantity": 9966,
+      "quantity": 9964,
       "images": [
         "https://cdn.dsmcdn.com/ty1968/prod/QC_ENRICHMENT/20261003/14/205dd933-1253-3050-aa03-cb5070ed7485/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1970/prod/QC_ENRICHMENT/20261003/14/25deb4b3-741c-3f15-8b05-8aeb5c07c8b5/1_org_zoom.jpg",
@@ -5277,6 +5277,20 @@
       "url": "https://www.trendyol.com/yc-dekor/hilal-antik-bakir-160-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076553?merchantId=254250&filterOverPriceListings=false"
     },
     {
+      "id": "7a92d5d9d7aaffde8474e4af72e299d9",
+      "title": "Asel Mat Altın 128 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
+      "brand": "Yc Dekor",
+      "description": "Asel Mat Altın 128 mm mobilya kulpu.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Düz, ince hatlı ve köşeli tasarımı modern mobilyalara sade bir görünüm verir.; ; Malzeme: Metal.; ; Renk seçenekleri: İnox, Mat Altın, Siyah.; Mat yüzeyi beyaz, açık ve koyu tonlu kapaklarla uyum sağlar.; ; Çift vida delikli kulptur.; Ölçü, iki vida deliğinin merkezleri arasındaki mesafedir: 128 mm = 12,8 cm.; Toplam boy değildir.; ; Doğru ölçü için mevcut kulbun iki vida deliği arasını, cetvelin 0 noktasından başlayarak ölçün.; ; Mutfak dolabı, çekmece, gardrop, komodin ve banyo dolabı kapaklarında kullanılabilir.; ; Temizlik için yalnızca nemli bez kullanın.; Çamaşır suyu, deterjan ve tuz ruhu kaplamaya zarar verir.",
+      "price": 243.9,
+      "salePrice": 197.9,
+      "quantity": 9994,
+      "images": [
+        "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/d4a3151f-7865-31bb-b15c-47fe50aba7d2/1_org_zoom.jpg"
+      ],
+      "category": "Mobilya Kulpu",
+      "url": "https://www.trendyol.com/yc-dekor/asel-mat-altin-128-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076550?merchantId=254250&filterOverPriceListings=false"
+    },
+    {
       "id": "f6d0ff2f3aafef179a2a4b985804840c",
       "title": "Esin Siyah Altın 224 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
       "brand": "Yc Dekor",
@@ -5294,20 +5308,6 @@
       ],
       "category": "Mobilya Kulpu",
       "url": "https://www.trendyol.com/yc-dekor/esin-siyah-altin-224-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076551?merchantId=254250&filterOverPriceListings=false"
-    },
-    {
-      "id": "7a92d5d9d7aaffde8474e4af72e299d9",
-      "title": "Asel Mat Altın 128 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
-      "brand": "Yc Dekor",
-      "description": "Asel Mat Altın 128 mm mobilya kulpu.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Düz, ince hatlı ve köşeli tasarımı modern mobilyalara sade bir görünüm verir.; ; Malzeme: Metal.; ; Renk seçenekleri: İnox, Mat Altın, Siyah.; Mat yüzeyi beyaz, açık ve koyu tonlu kapaklarla uyum sağlar.; ; Çift vida delikli kulptur.; Ölçü, iki vida deliğinin merkezleri arasındaki mesafedir: 128 mm = 12,8 cm.; Toplam boy değildir.; ; Doğru ölçü için mevcut kulbun iki vida deliği arasını, cetvelin 0 noktasından başlayarak ölçün.; ; Mutfak dolabı, çekmece, gardrop, komodin ve banyo dolabı kapaklarında kullanılabilir.; ; Temizlik için yalnızca nemli bez kullanın.; Çamaşır suyu, deterjan ve tuz ruhu kaplamaya zarar verir.",
-      "price": 243.9,
-      "salePrice": 197.9,
-      "quantity": 9994,
-      "images": [
-        "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/d4a3151f-7865-31bb-b15c-47fe50aba7d2/1_org_zoom.jpg"
-      ],
-      "category": "Mobilya Kulpu",
-      "url": "https://www.trendyol.com/yc-dekor/asel-mat-altin-128-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076550?merchantId=254250&filterOverPriceListings=false"
     },
     {
       "id": "07e2e6e6e74c0b7a09bbb7c7b5b664b6",
@@ -5358,7 +5358,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı kalınyay dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü 64 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 83.16,
       "salePrice": 83.16,
-      "quantity": 9988,
+      "quantity": 9987,
       "images": [
         "https://cdn.dsmcdn.com/ty1966/prod/QC_PREP/20260928/04/f7c0c38e-29d9-30db-954e-fb0bfc07a74a/1_org_zoom.jpg"
       ],
@@ -6001,7 +6001,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı arasgomme dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü 160 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 272.9,
       "salePrice": 231.9,
-      "quantity": 9994,
+      "quantity": 9991,
       "images": [
         "https://cdn.dsmcdn.com/ty1966/prod/QC_PREP/20260927/22/4af7598a-4d17-39b1-b72a-c2a0e88d1612/1_org_zoom.jpg"
       ],
@@ -6027,20 +6027,6 @@
       "url": "https://www.trendyol.com/yc-dekor/midye-siyah-160-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076490?merchantId=254250&filterOverPriceListings=false"
     },
     {
-      "id": "442fcec6bd1f2e6f45cad564f3d6bd67",
-      "title": "Kardelen Antik Bakır Düğme Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
-      "brand": "Yc Dekor",
-      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı kardelen dir.; Ürünün rengi Antik Bakır dir.; Ürünün Ölçüsü Tek Delikli dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
-      "price": 167.9,
-      "salePrice": 133.9,
-      "quantity": 10000,
-      "images": [
-        "https://cdn.dsmcdn.com/ty1966/prod/QC_PREP/20260928/04/e43c85bf-c292-3360-8477-ffb1ce6dacee/1_org_zoom.jpg"
-      ],
-      "category": "Mobilya Kulpu",
-      "url": "https://www.trendyol.com/yc-dekor/kardelen-antik-bakir-du-g-me-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076487?merchantId=254250&filterOverPriceListings=false"
-    },
-    {
       "id": "b0b1673747f2a409894e3de7830a183e",
       "title": "Gömme Antik Sarı 32 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
       "brand": "Yc Dekor",
@@ -6053,6 +6039,20 @@
       ],
       "category": "Mobilya Kulpu",
       "url": "https://www.trendyol.com/yc-dekor/go-mme-antik-sari-32-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076493?merchantId=254250&filterOverPriceListings=false"
+    },
+    {
+      "id": "442fcec6bd1f2e6f45cad564f3d6bd67",
+      "title": "Kardelen Antik Bakır Düğme Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
+      "brand": "Yc Dekor",
+      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı kardelen dir.; Ürünün rengi Antik Bakır dir.; Ürünün Ölçüsü Tek Delikli dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
+      "price": 167.9,
+      "salePrice": 133.9,
+      "quantity": 9984,
+      "images": [
+        "https://cdn.dsmcdn.com/ty1966/prod/QC_PREP/20260928/04/e43c85bf-c292-3360-8477-ffb1ce6dacee/1_org_zoom.jpg"
+      ],
+      "category": "Mobilya Kulpu",
+      "url": "https://www.trendyol.com/yc-dekor/kardelen-antik-bakir-du-g-me-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076487?merchantId=254250&filterOverPriceListings=false"
     },
     {
       "id": "864e58c8a3be0188012dc2605d37a2bd",
@@ -6284,7 +6284,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı lidya dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü 160 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 254.9,
       "salePrice": 168.9,
-      "quantity": 9948,
+      "quantity": 9944,
       "images": [
         "https://cdn.dsmcdn.com/ty1998/prod/QC_ENRICHMENT/20261030/13/526db128-80a0-3d45-bb41-8403a0e37d07/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty2000/prod/QC_ENRICHMENT/20261030/13/93769d86-4b9c-31aa-b375-87c62d2ec320/1_org_zoom.jpg",
@@ -6637,20 +6637,6 @@
       "url": "https://www.trendyol.com/yc-dekor/hilal-antik-gu-mu-s-du-g-me-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076433?merchantId=254250&filterOverPriceListings=false"
     },
     {
-      "id": "8ff7b0f90604761fb288193a104807e7",
-      "title": "Asel Mat Altın 320 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
-      "brand": "Yc Dekor",
-      "description": "Asel Mat Altın 320 mm mobilya kulpu.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Düz, ince hatlı ve köşeli tasarımı modern mobilyalara sade bir görünüm verir.; ; Malzeme: Metal.; ; Renk seçenekleri: İnox, Mat Altın, Siyah.; Mat yüzeyi beyaz, açık ve koyu tonlu kapaklarla uyum sağlar.; ; Çift vida delikli kulptur.; Ölçü, iki vida deliğinin merkezleri arasındaki mesafedir: 320 mm = 32 cm.; Toplam boy değildir.; ; Doğru ölçü için mevcut kulbun iki vida deliği arasını, cetvelin 0 noktasından başlayarak ölçün.; ; Mutfak dolabı, çekmece, gardrop, komodin ve banyo dolabı kapaklarında kullanılabilir.; ; Temizlik için yalnızca nemli bez kullanın.; Çamaşır suyu, deterjan ve tuz ruhu kaplamaya zarar verir.",
-      "price": 333.9,
-      "salePrice": 245.9,
-      "quantity": 9990,
-      "images": [
-        "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/d4a3151f-7865-31bb-b15c-47fe50aba7d2/1_org_zoom.jpg"
-      ],
-      "category": "Mobilya Kulpu",
-      "url": "https://www.trendyol.com/yc-dekor/asel-mat-altin-320-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076427?merchantId=254250&filterOverPriceListings=false"
-    },
-    {
       "id": "d46f546270b2a6358d39c013ee74d2b8",
       "title": "Kardelen Krom 96 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
       "brand": "Yc Dekor",
@@ -6663,6 +6649,20 @@
       ],
       "category": "Mobilya Kulpu",
       "url": "https://www.trendyol.com/yc-dekor/kardelen-krom-96-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076430?merchantId=254250&filterOverPriceListings=false"
+    },
+    {
+      "id": "8ff7b0f90604761fb288193a104807e7",
+      "title": "Asel Mat Altın 320 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
+      "brand": "Yc Dekor",
+      "description": "Asel Mat Altın 320 mm mobilya kulpu.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Düz, ince hatlı ve köşeli tasarımı modern mobilyalara sade bir görünüm verir.; ; Malzeme: Metal.; ; Renk seçenekleri: İnox, Mat Altın, Siyah.; Mat yüzeyi beyaz, açık ve koyu tonlu kapaklarla uyum sağlar.; ; Çift vida delikli kulptur.; Ölçü, iki vida deliğinin merkezleri arasındaki mesafedir: 320 mm = 32 cm.; Toplam boy değildir.; ; Doğru ölçü için mevcut kulbun iki vida deliği arasını, cetvelin 0 noktasından başlayarak ölçün.; ; Mutfak dolabı, çekmece, gardrop, komodin ve banyo dolabı kapaklarında kullanılabilir.; ; Temizlik için yalnızca nemli bez kullanın.; Çamaşır suyu, deterjan ve tuz ruhu kaplamaya zarar verir.",
+      "price": 333.9,
+      "salePrice": 245.9,
+      "quantity": 9978,
+      "images": [
+        "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/d4a3151f-7865-31bb-b15c-47fe50aba7d2/1_org_zoom.jpg"
+      ],
+      "category": "Mobilya Kulpu",
+      "url": "https://www.trendyol.com/yc-dekor/asel-mat-altin-320-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076427?merchantId=254250&filterOverPriceListings=false"
     },
     {
       "id": "624a17dd00c46456ea817b4023559343",
@@ -6809,7 +6809,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı midye dir.; Ürünün rengi Mat Altın dir.; Ürünün Ölçüsü Tek Delikli dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 169.9,
       "salePrice": 129.9,
-      "quantity": 9827,
+      "quantity": 9825,
       "images": [
         "https://cdn.dsmcdn.com/ty1968/prod/QC_ENRICHMENT/20261003/14/bb03658a-29ca-3452-b6ae-10d81d969720/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1969/prod/QC_ENRICHMENT/20261003/14/488d23e5-bed5-3fcc-9c08-cad5e93de7ea/1_org_zoom.jpg",
@@ -6981,24 +6981,6 @@
       "url": "https://www.trendyol.com/yc-dekor/firuze-antik-sari-160-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076381?merchantId=254250&filterOverPriceListings=false"
     },
     {
-      "id": "04582de785104b10b95d907e000beabd",
-      "title": "Hilal Siyah Düğme Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
-      "brand": "Yc Dekor",
-      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı hilal dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü Tek Delikli dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
-      "price": 144.9,
-      "salePrice": 90.9,
-      "quantity": 9991,
-      "images": [
-        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/732446d4-d985-32bd-8720-0925222925d5/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/75ff3ead-c142-347f-a8aa-f3cb9c7ecf43/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/fa0a481b-0c29-3384-9de6-248b04083a2b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/ty1981/prod/QC_ENRICHMENT/20261016/13/fb3c8186-95d6-3373-b3df-4790bec71ef3/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/ty1569/prod/QC/20240924/21/0b0306bb-a887-3444-bde5-c0049675e5e2/1_org_zoom.jpg"
-      ],
-      "category": "Mobilya Kulpu",
-      "url": "https://www.trendyol.com/yc-dekor/hilal-siyah-du-g-me-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076380?merchantId=254250&filterOverPriceListings=false"
-    },
-    {
       "id": "ad581dff7ffda198a9eccf39bbf5a99a",
       "title": "Midye Antik Bakır 64 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
       "brand": "Yc Dekor",
@@ -7014,6 +6996,24 @@
       ],
       "category": "Mobilya Kulpu",
       "url": "https://www.trendyol.com/yc-dekor/midye-antik-bakir-64-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076379?merchantId=254250&filterOverPriceListings=false"
+    },
+    {
+      "id": "04582de785104b10b95d907e000beabd",
+      "title": "Hilal Siyah Düğme Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
+      "brand": "Yc Dekor",
+      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı hilal dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü Tek Delikli dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
+      "price": 144.9,
+      "salePrice": 90.9,
+      "quantity": 9986,
+      "images": [
+        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/732446d4-d985-32bd-8720-0925222925d5/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/75ff3ead-c142-347f-a8aa-f3cb9c7ecf43/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/fa0a481b-0c29-3384-9de6-248b04083a2b/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty1981/prod/QC_ENRICHMENT/20261016/13/fb3c8186-95d6-3373-b3df-4790bec71ef3/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty1569/prod/QC/20240924/21/0b0306bb-a887-3444-bde5-c0049675e5e2/1_org_zoom.jpg"
+      ],
+      "category": "Mobilya Kulpu",
+      "url": "https://www.trendyol.com/yc-dekor/hilal-siyah-du-g-me-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076380?merchantId=254250&filterOverPriceListings=false"
     },
     {
       "id": "b8fad98124b8596f8b5bff2c53436e69",
@@ -7139,7 +7139,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı yanhalka dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü 32 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 281.9,
       "salePrice": 175.9,
-      "quantity": 9994,
+      "quantity": 9993,
       "images": [
         "https://cdn.dsmcdn.com/ty1976/prod/QC_ENRICHMENT/20261009/19/8937a60b-8f00-3f50-9411-a7fe18b598ff/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1976/prod/QC_ENRICHMENT/20261009/19/3f252f2f-3324-3720-9369-d9ee8dd91c22/1_org_zoom.jpg",
@@ -7156,7 +7156,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı hilal dir.; Ürünün rengi Altın dir.; Ürünün Ölçüsü 128 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 366.9,
       "salePrice": 254.9,
-      "quantity": 147,
+      "quantity": 145,
       "images": [
         "https://cdn.dsmcdn.com/ty1981/prod/QC_ENRICHMENT/20261016/13/800dc5ed-3a1c-3ae0-93a5-730f345f99ed/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1981/prod/QC_ENRICHMENT/20261016/13/393d3167-3e76-3eb4-b0dc-6a88231d6e0a/1_org_zoom.jpg",
@@ -7229,25 +7229,6 @@
       "url": "https://www.trendyol.com/yc-dekor/hilal-antik-gu-mu-s-128-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076361?merchantId=254250&filterOverPriceListings=false"
     },
     {
-      "id": "a6ec5adb3b7ec3e5a56cd3998e07bd85",
-      "title": "Hilal Siyah 96 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
-      "brand": "Yc Dekor",
-      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı hilal dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü 96 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
-      "price": 281.9,
-      "salePrice": 219.9,
-      "quantity": 9995,
-      "images": [
-        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/08614f65-5542-3782-9bc8-062bff60db51/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/ty1981/prod/QC_ENRICHMENT/20261016/13/2f3c3113-f7fd-3929-ac60-3492821481e2/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/c347d1da-b519-3f66-959d-7c5395c6b02a/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/6a28436d-ce22-3362-b99b-4d33accc0be1/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/ty1980/prod/QC_ENRICHMENT/20261016/13/712af56a-8dd0-3c15-9ab6-bb9b6e7b1557/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/ty1578/prod/QC/20241005/00/3cf2e62b-4227-3861-87f7-d1d00720f9b9/1_org_zoom.jpg"
-      ],
-      "category": "Mobilya Kulpu",
-      "url": "https://www.trendyol.com/yc-dekor/hilal-siyah-96-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076367?merchantId=254250&filterOverPriceListings=false"
-    },
-    {
       "id": "5cf4bcb8711728ad3c442b9bdfa14aa4",
       "title": "Firuze Antik Sarı 128 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
       "brand": "Yc Dekor",
@@ -7260,6 +7241,25 @@
       ],
       "category": "Mobilya Kulpu",
       "url": "https://www.trendyol.com/yc-dekor/firuze-antik-sari-128-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076362?merchantId=254250&filterOverPriceListings=false"
+    },
+    {
+      "id": "a6ec5adb3b7ec3e5a56cd3998e07bd85",
+      "title": "Hilal Siyah 96 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
+      "brand": "Yc Dekor",
+      "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı hilal dir.; Ürünün rengi Siyah dir.; Ürünün Ölçüsü 96 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
+      "price": 281.9,
+      "salePrice": 219.9,
+      "quantity": 9991,
+      "images": [
+        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/08614f65-5542-3782-9bc8-062bff60db51/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty1981/prod/QC_ENRICHMENT/20261016/13/2f3c3113-f7fd-3929-ac60-3492821481e2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/c347d1da-b519-3f66-959d-7c5395c6b02a/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/6a28436d-ce22-3362-b99b-4d33accc0be1/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty1980/prod/QC_ENRICHMENT/20261016/13/712af56a-8dd0-3c15-9ab6-bb9b6e7b1557/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty1578/prod/QC/20241005/00/3cf2e62b-4227-3861-87f7-d1d00720f9b9/1_org_zoom.jpg"
+      ],
+      "category": "Mobilya Kulpu",
+      "url": "https://www.trendyol.com/yc-dekor/hilal-siyah-96-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076367?merchantId=254250&filterOverPriceListings=false"
     },
     {
       "id": "8673405d217460cb284097ac7af18a19",
@@ -7307,20 +7307,6 @@
       "url": "https://www.trendyol.com/yc-dekor/elif-antik-sari-96-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076356?merchantId=254250&filterOverPriceListings=false"
     },
     {
-      "id": "c6c5da4c5387f1ac895b917b75388dfc",
-      "title": "Asel Mat Altın 224 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
-      "brand": "Yc Dekor",
-      "description": "Asel Mat Altın 224 mm mobilya kulpu.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Düz, ince hatlı ve köşeli tasarımı modern mobilyalara sade bir görünüm verir.; ; Malzeme: Metal.; ; Renk seçenekleri: İnox, Mat Altın, Siyah.; Mat yüzeyi beyaz, açık ve koyu tonlu kapaklarla uyum sağlar.; ; Çift vida delikli kulptur.; Ölçü, iki vida deliğinin merkezleri arasındaki mesafedir: 224 mm = 22,4 cm.; Toplam boy değildir.; ; Doğru ölçü için mevcut kulbun iki vida deliği arasını, cetvelin 0 noktasından başlayarak ölçün.; ; Mutfak dolabı, çekmece, gardrop, komodin ve banyo dolabı kapaklarında kullanılabilir.; ; Temizlik için yalnızca nemli bez kullanın.; Çamaşır suyu, deterjan ve tuz ruhu kaplamaya zarar verir.",
-      "price": 263.9,
-      "salePrice": 241.9,
-      "quantity": 9995,
-      "images": [
-        "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/d4a3151f-7865-31bb-b15c-47fe50aba7d2/1_org_zoom.jpg"
-      ],
-      "category": "Mobilya Kulpu",
-      "url": "https://www.trendyol.com/yc-dekor/asel-mat-altin-224-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076352?merchantId=254250&filterOverPriceListings=false"
-    },
-    {
       "id": "124fe0f7387c3871b8d17cb355e330bc",
       "title": "Rustik Sarkaç Altın Düğme Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
       "brand": "Yc Dekor",
@@ -7333,6 +7319,20 @@
       ],
       "category": "Mobilya Kulpu",
       "url": "https://www.trendyol.com/yc-dekor/rustik-sarkac-altin-du-g-me-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076351?merchantId=254250&filterOverPriceListings=false"
+    },
+    {
+      "id": "c6c5da4c5387f1ac895b917b75388dfc",
+      "title": "Asel Mat Altın 224 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
+      "brand": "Yc Dekor",
+      "description": "Asel Mat Altın 224 mm mobilya kulpu.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Düz, ince hatlı ve köşeli tasarımı modern mobilyalara sade bir görünüm verir.; ; Malzeme: Metal.; ; Renk seçenekleri: İnox, Mat Altın, Siyah.; Mat yüzeyi beyaz, açık ve koyu tonlu kapaklarla uyum sağlar.; ; Çift vida delikli kulptur.; Ölçü, iki vida deliğinin merkezleri arasındaki mesafedir: 224 mm = 22,4 cm.; Toplam boy değildir.; ; Doğru ölçü için mevcut kulbun iki vida deliği arasını, cetvelin 0 noktasından başlayarak ölçün.; ; Mutfak dolabı, çekmece, gardrop, komodin ve banyo dolabı kapaklarında kullanılabilir.; ; Temizlik için yalnızca nemli bez kullanın.; Çamaşır suyu, deterjan ve tuz ruhu kaplamaya zarar verir.",
+      "price": 263.9,
+      "salePrice": 241.9,
+      "quantity": 9995,
+      "images": [
+        "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/d4a3151f-7865-31bb-b15c-47fe50aba7d2/1_org_zoom.jpg"
+      ],
+      "category": "Mobilya Kulpu",
+      "url": "https://www.trendyol.com/yc-dekor/asel-mat-altin-224-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206076352?merchantId=254250&filterOverPriceListings=false"
     },
     {
       "id": "a487b50deab820e6b45388f3402d08f1",
@@ -7711,7 +7711,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı huma dir.; Ürünün rengi İnox dir.; Ürünün Ölçüsü 320 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 380.9,
       "salePrice": 380.9,
-      "quantity": 9979,
+      "quantity": 9969,
       "images": [
         "https://cdn.dsmcdn.com/ty2025/prod/QC_ENRICHMENT/20261116/21/b6463797-6f1a-3d29-a3aa-ecb8cbe2a03b/1_org_zoom.jpg"
       ],
@@ -8200,7 +8200,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı damla dir.; Ürünün rengi Antik Sarı dir.; Ürünün Ölçüsü Tek Delikli dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 172.9,
       "salePrice": 101.9,
-      "quantity": 9942,
+      "quantity": 9917,
       "images": [
         "https://cdn.dsmcdn.com/ty1978/prod/QC_ENRICHMENT/20261014/15/68aea9b5-ab59-3e8e-a57e-af6fc14644f6/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1977/prod/QC_ENRICHMENT/20261014/15/c375ef1d-94f4-335a-8ad0-894344177019/1_org_zoom.jpg",
@@ -8328,6 +8328,20 @@
       "url": "https://www.trendyol.com/yc-dekor/tabaka-ofis-mat-krom-32-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206075780?merchantId=254250&filterOverPriceListings=false"
     },
     {
+      "id": "2dc31c2a08094e83b0ff55f3bdece3c2",
+      "title": "Saltuk Antik Sarı 64 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
+      "brand": "Yc Dekor",
+      "description": "Saltuk Antik Sarı 64 mm mobilya kulpu.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Gövdesi kademeli, çizgili ve koni formludur.; İki ucu geniş tabanlı ayaklarla kapağa oturur.; Country ve klasik mobilyalarda dekoratif durur.; ; Malzeme: Metal.; ; Çift vida delikli kulptur.; Ölçü, iki vida deliğinin merkezleri arasındaki mesafedir; toplam boy değildir.; 64 mm = 6,4 cm.; ; Doğru ölçü için mevcut kulbun iki vida deliği arasını, cetvelin 0 noktasından başlayarak ölçün.; ; Koyu yeşil, beyaz, bej ve gri tonlu kapaklarla uyumludur.; ; Mutfak dolabı, çekmece, komodin, şifonyer ve banyo dolabı kapaklarında kullanılabilir.; ; Temizlikte yalnızca nemli bez kullanın.; Çamaşır suyu, deterjan ve tuz ruhu kaplamaya zarar verir.",
+      "price": 91.9,
+      "salePrice": 91.9,
+      "quantity": 321,
+      "images": [
+        "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/7bc130cb-6fe8-32df-a88e-60dbe0ede504/1_org_zoom.jpg"
+      ],
+      "category": "Mobilya Kulpu",
+      "url": "https://www.trendyol.com/yc-dekor/saltuk-antik-sari-64-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206075779?merchantId=254250&filterOverPriceListings=false"
+    },
+    {
       "id": "98a5127798034c3da4e54d1eb5d5d701",
       "title": "Safran Bronz 224 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
       "brand": "Yc Dekor",
@@ -8340,20 +8354,6 @@
       ],
       "category": "Mobilya Kulpu",
       "url": "https://www.trendyol.com/yc-dekor/safran-bronz-224-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206075781?merchantId=254250&filterOverPriceListings=false"
-    },
-    {
-      "id": "2dc31c2a08094e83b0ff55f3bdece3c2",
-      "title": "Saltuk Antik Sarı 64 Mm Kulp Lüks Country Mutfak Mobilya Dolap Çekmece Kulpu",
-      "brand": "Yc Dekor",
-      "description": "Saltuk Antik Sarı 64 mm mobilya kulpu.; ; Ürün adet fiyatıdır.; ; Montaj vidaları ürünle birlikte gönderilir.; ; Gövdesi kademeli, çizgili ve koni formludur.; İki ucu geniş tabanlı ayaklarla kapağa oturur.; Country ve klasik mobilyalarda dekoratif durur.; ; Malzeme: Metal.; ; Çift vida delikli kulptur.; Ölçü, iki vida deliğinin merkezleri arasındaki mesafedir; toplam boy değildir.; 64 mm = 6,4 cm.; ; Doğru ölçü için mevcut kulbun iki vida deliği arasını, cetvelin 0 noktasından başlayarak ölçün.; ; Koyu yeşil, beyaz, bej ve gri tonlu kapaklarla uyumludur.; ; Mutfak dolabı, çekmece, komodin, şifonyer ve banyo dolabı kapaklarında kullanılabilir.; ; Temizlikte yalnızca nemli bez kullanın.; Çamaşır suyu, deterjan ve tuz ruhu kaplamaya zarar verir.",
-      "price": 91.9,
-      "salePrice": 91.9,
-      "quantity": 322,
-      "images": [
-        "https://cdn.dsmcdn.com/ty2023/prod/QC_ENRICHMENT/20261116/21/7bc130cb-6fe8-32df-a88e-60dbe0ede504/1_org_zoom.jpg"
-      ],
-      "category": "Mobilya Kulpu",
-      "url": "https://www.trendyol.com/yc-dekor/saltuk-antik-sari-64-mm-kulp-lu-ks-country-mutfak-mobilya-dolap-c-ekmece-kulpu-p-1206075779?merchantId=254250&filterOverPriceListings=false"
     },
     {
       "id": "44b9733ac099bbe29ea08dbd7c537aee",
@@ -8376,7 +8376,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı yanhalka dir.; Ürünün rengi Krom dir.; Ürünün Ölçüsü 32 mm dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 315.9,
       "salePrice": 181.9,
-      "quantity": 17,
+      "quantity": 15,
       "images": [
         "https://cdn.dsmcdn.com/ty1975/prod/QC_ENRICHMENT/20261009/19/39580ed7-0253-39ab-92cb-5ae010186cff/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1975/prod/QC_ENRICHMENT/20261009/19/241cd23a-3b73-3b00-a69f-9e35f3dbfff8/1_org_zoom.jpg",
@@ -8768,7 +8768,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı hilal dir.; Ürünün rengi Altın dir.; Ürünün Ölçüsü Tek Delikli dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 181.9,
       "salePrice": 160.9,
-      "quantity": 176,
+      "quantity": 172,
       "images": [
         "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/31dbc3db-6499-325d-8813-c38021b9974c/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1982/prod/QC_ENRICHMENT/20261016/13/fbe0453a-05f0-3490-98a8-f32dca300418/1_org_zoom.jpg",
@@ -8785,7 +8785,7 @@
       "description": "Ürün tek adet fiyatıdır.; Ürün Metal malzemeden imal edilmiştir.; Ürünün Model Adı misket dir.; Ürünün rengi Altın dir.; Ürünün Ölçüsü Tek Delikli dir.; Ürün ölçüleri çift vida girişli ürünlerde ürünün iki vida deliği arasındaki mesafeyi temsil etmektedir.; Ürün temizliğinde kimyasal temizleyiciler (deterjan, tuz ruhu, çamaşır suyu vb.; ) ürünün kaplamasına zarar verdiğinden sadece nemli bez ile temizlenmesi tavsiye edilir.; Mevcut kulpunuzun ölçüsünü iki vida deliği arasındaki mesafeyi merkezden merkeze metrenin 0 noktasından başlayarak doğru ölçüm yapılması gerekmektedir.; Kulp Ölçüleri standart 32 mm ve katlarıdır örneğin ; 32, 64, 96 , 128, 160, 192, 224, 256 mm vb.; dir.; Ürün Montaj vidaları ürün beraberinde gönderilmektedir.",
       "price": 218.9,
       "salePrice": 117.9,
-      "quantity": 9985,
+      "quantity": 9972,
       "images": [
         "https://cdn.dsmcdn.com/ty1965/prod/QC_PREP/20260928/12/b8825b81-b5fc-3b00-b269-5fa7159ad4f6/1_org_zoom.jpg"
       ],
@@ -8799,7 +8799,7 @@
       "description": "- Modern tasarımıyla evinizin dekorasyonuna şıklık katar.; - Aynalı yüzeyi sayesinde hem takılarınızı sergileyebilir hem de aynanız olarak kullanabilirsiniz.; - Suntalam materyali ile dayanıklı ve uzun ömürlü bir kullanım sunar.; - Kapaklı yapısı sayesinde takılarınızı tozdan ve dış etkenlerden korur.; - 104 cm yükseklik ve 11 cm derinlik ölçüleriyle ideal boyutlarda tasarlanmıştır.; - Türkiye'de üretilmiş olup, yerli üretim kalitesini yansıtır.; ÜRÜN ÖZELLIKLERI: KASA: BOY:99 CM EN: 35,5 CM KAPAK: BOY: 104 CM EN 38 CM RAF: BOY:32 CM EN:10,5 CM CAM:BOY:90 CM EN:30 CM 3 ADET TAKI ASMA APARATI VE 3 ADET RAF BULUNMAKTADIR.; 18MM SUNTADAN ÜRETILMEKTEDIR.; KAPAK BEYAZ KASA CADİZ RENGINDEDIR.;",
       "price": 3750,
       "salePrice": 3750,
-      "quantity": 84,
+      "quantity": 83,
       "images": [
         "https://cdn.dsmcdn.com/ty2000/prod/QC_ENRICHMENT/20261030/16/7a102c91-8183-3b6c-8a60-37db7590fd14/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1999/prod/QC_ENRICHMENT/20261030/16/cf087801-f1d8-36f0-9ab7-daa79a2699e8/1_org_zoom.jpg",
@@ -9131,7 +9131,7 @@
       "description": "- Çekmece içi düzenleme için ideal boyutlara sahip, 86 x 49 cm ölçülerinde geniş bir alan sunar.; - Gıda ile temas için güvenli, elde yıkanarak kolayca temizlenebilir materyalden üretilmiştir.; - Dayanıklı plastik malzemeden yapılmış olup, uzun ömürlü kullanım sağlar.; - Türkiye'de üretilmiştir, yerli üretim kalitesini mutfağınıza taşır.;",
       "price": 1486.9,
       "salePrice": 1113.9,
-      "quantity": 9996,
+      "quantity": 9995,
       "images": [
         "https://cdn.dsmcdn.com/ty1856/prod/QC_PREP/20260415/12/a2b9bf96-6e9b-34ee-8a97-8a21a7172a34/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1856/prod/QC_PREP/20260415/12/7807df62-fc29-334d-8ae5-9f1f08c95e55/1_org_zoom.jpg",
@@ -9196,7 +9196,7 @@
       "description": "- Geniş ve kullanışlı boyutları ile mutfak çekmecelerinizde kaşık, çatal, bıçak ve diğer mutfak gereçlerinizi düzenli bir şekilde saklamanızı sağlar.; - Dayanıklı plastik materyalden üretilmiştir, uzun ömürlü kullanım sunar.; - Türkiye'de üretilmiştir, yerli üretim ürün kalitesini ve güvenilirliğini garanti eder.; - Gıda ile temas için uygundur, elde yıkama önerilir.;",
       "price": 1388.9,
       "salePrice": 1010.9,
-      "quantity": 9995,
+      "quantity": 9994,
       "images": [
         "https://cdn.dsmcdn.com/ty1856/prod/QC_PREP/20260415/12/f44e353c-5270-30ec-9933-f687a6a81a07/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1854/prod/QC_PREP/20260415/12/227ccf55-7a02-3fba-b9ba-4518168b3042/1_org_zoom.jpg",
@@ -9276,7 +9276,7 @@
       "description": "- Çekmece içlerini düzenli ve kullanışlı hale getiren pratik bir çözüm sunar.; - 62 cm x 49 cm boyutlarıyla geniş çekmeceler için idealdir.; - Farklı boyutlardaki kaşık, çatal, bıçak ve diğer mutfak gereçlerinizi kolayca organize etmenizi sağlar.; - Kaymaz yüzeyi sayesinde çekmecede sabit durur ve eşyalarınızın kaymasını önler.; - Kolay temizlenebilir malzemeden üretilmiştir, hijyenik bir kullanım sunar.; - Dayanıklı yapısı ile uzun süreli kullanım imkanı sağlar.;",
       "price": 1277.9,
       "salePrice": 895.9,
-      "quantity": 10000,
+      "quantity": 9999,
       "images": [
         "https://cdn.dsmcdn.com/ty1854/prod/QC_PREP/20260415/11/eef7bae2-1c41-3017-9765-d6aeda4a5d6d/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1854/prod/QC_PREP/20260415/11/5f1690c4-b016-325f-8265-03f2550396e6/1_org_zoom.jpg",
@@ -9292,7 +9292,7 @@
       "description": "- Çekmece içlerini düzenli ve kullanışlı hale getiren pratik bir çözüm sunar.; - 62 cm x 49 cm boyutlarıyla geniş çekmeceler için idealdir.; - Farklı boyutlardaki kaşık, çatal, bıçak ve diğer mutfak gereçlerinizi kolayca organize etmenizi sağlar.; - Kaymaz yüzeyi sayesinde çekmecede sabit durur ve eşyalarınızın kaymasını önler.; - Kolay temizlenebilir malzemeden üretilmiştir, hijyenik bir kullanım sunar.; - Dayanıklı yapısı ile uzun süreli kullanım imkanı sağlar.;",
       "price": 1194.9,
       "salePrice": 829.9,
-      "quantity": 10000,
+      "quantity": 9999,
       "images": [
         "https://cdn.dsmcdn.com/ty1854/prod/QC_PREP/20260415/11/e62dfcf6-414e-3d22-a70e-91ca6b4bebef/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1855/prod/QC_PREP/20260415/11/2952e7c1-026f-3d3d-b209-d836748f6e60/1_org_zoom.jpg",
@@ -10426,7 +10426,7 @@
       "description": "- 96mm (9.6cm) çapında, geniş kullanım alanı sunan ahşap kulp.; - Lüks tasarımıyla mutfak mobilyalarınıza şıklık katan çift delikli bağlantı sistemi.; - Dayanıklı ve uzun ömürlü kullanım için yüksek kaliteli malzemeden üretilmiştir.; - Kolay montaj imkanı sağlayan pratik yapısı ile zamandan tasarruf eder.; - Doğal ahşap rengiyle her türlü dekorasyona uyum sağlayarak estetik bir görünüm oluşturur.; DOĞAL AHŞAP ÜRÜNLERDE TON FARKI OLABILIR!!",
       "price": 69.99,
       "salePrice": 69.99,
-      "quantity": 1000,
+      "quantity": 989,
       "images": [
         "https://cdn.dsmcdn.com/ty1719/prod/QC_PREP/20250804/15/9592ff13-9167-3fc6-9347-0b95f38c575f/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1719/prod/QC_PREP/20250804/15/c112bd93-17f4-37bf-be9e-7f6c2a1c1515/1_org_zoom.jpg",
@@ -13051,7 +13051,7 @@
       "description": "- Country tarzı mutfak mobilyalarınızda şıklığı ve dayanıklılığı bir arada sunan ahşap kulp.; - Tek delikli tasarımı ile kolay montaj imkanı sağlar, ekstra aksesuar ihtiyacını ortadan kaldırır.; - Hava geçirgen yapısı sayesinde zamanla kararma veya paslanma gibi sorunlara karşı dirençlidir.; - Doğal ahşap rengiyle mevcut dekorasyonunuza sıcaklık ve doğal bir dokunuş katar.; - Web renk seçeneği olarak kahverengi tonuyla her türlü iç mekan tasarımına uyum sağlar.; DOĞAL AHŞAP ÜRÜNLER DE TON FARKI OLABİLİR!!!",
       "price": 44.5,
       "salePrice": 44.5,
-      "quantity": 9711,
+      "quantity": 9682,
       "images": [
         "https://cdn.dsmcdn.com/ty1767/prod/QC_ENRICHMENT/20251008/23/3c3e1f8f-d09c-3447-9174-872a87907a56/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty1768/prod/QC_ENRICHMENT/20251008/23/fc9e34cc-3091-338a-b80e-ba45b03f3487/1_org_zoom.jpg",
