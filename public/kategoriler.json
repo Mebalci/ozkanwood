@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:59:17.949667",
+  "updatedAt": "2026-12-01T20:29:07.212110",
   "categories": [
     {
       "id": 1,
@@ -13,97 +13,157 @@
     },
     {
       "id": 3,
-      "name": "Askılık",
+      "name": "Askı",
       "parentId": null
     },
     {
       "id": 4,
-      "name": "Banyo Düzenleyici",
+      "name": "Askılık",
       "parentId": null
     },
     {
       "id": 5,
-      "name": "Boyama Seti",
+      "name": "Banyo Düzenleyici",
       "parentId": null
     },
     {
       "id": 6,
-      "name": "Dolap İçi Düzenleyici",
+      "name": "Boyama Seti",
       "parentId": null
     },
     {
       "id": 7,
-      "name": "Duvar Dekorasyon Ürünü",
+      "name": "Dolap İçi Düzenleyici",
       "parentId": null
     },
     {
       "id": 8,
-      "name": "Duvar Saati",
+      "name": "Duvar Dekorasyon Ürünü",
       "parentId": null
     },
     {
       "id": 9,
-      "name": "Eğitici Oyuncak",
+      "name": "Duvar Saati",
       "parentId": null
     },
     {
       "id": 10,
-      "name": "Kaşıklık",
+      "name": "El Zımparası",
       "parentId": null
     },
     {
       "id": 11,
-      "name": "Makyaj & Takı Organizeri",
+      "name": "Eğitici Oyuncak",
       "parentId": null
     },
     {
       "id": 12,
-      "name": "Mobilya Hırdavatı",
+      "name": "Kablo Düzenleyici",
       "parentId": null
     },
     {
       "id": 13,
-      "name": "Mobilya Kulpu",
+      "name": "Kapı Hırdavatı",
       "parentId": null
     },
     {
       "id": 14,
-      "name": "Mousepad",
+      "name": "Kapı Stoperi",
       "parentId": null
     },
     {
       "id": 15,
-      "name": "Notebook Çantası",
+      "name": "Kaşıklık",
       "parentId": null
     },
     {
       "id": 16,
-      "name": "Takı ve Aksesuar Dolapları",
+      "name": "Makyaj & Takı Organizeri",
       "parentId": null
     },
     {
       "id": 17,
-      "name": "Tuvalet Kağıtlığı",
+      "name": "Matkap Aksesuarları",
       "parentId": null
     },
     {
       "id": 18,
-      "name": "Vestiyer Askısı",
+      "name": "Matkap Ucu",
       "parentId": null
     },
     {
       "id": 19,
-      "name": "Yan Sehpa",
+      "name": "Mobilya Ayakları",
       "parentId": null
     },
     {
       "id": 20,
-      "name": "Zigon",
+      "name": "Mobilya Hırdavatı",
       "parentId": null
     },
     {
       "id": 21,
+      "name": "Mobilya Kulpu",
+      "parentId": null
+    },
+    {
+      "id": 22,
+      "name": "Mousepad",
+      "parentId": null
+    },
+    {
+      "id": 23,
+      "name": "Notebook Çantası",
+      "parentId": null
+    },
+    {
+      "id": 24,
+      "name": "Takı ve Aksesuar Dolapları",
+      "parentId": null
+    },
+    {
+      "id": 25,
+      "name": "Tuvalet Kağıtlığı",
+      "parentId": null
+    },
+    {
+      "id": 26,
+      "name": "Vestiyer Askısı",
+      "parentId": null
+    },
+    {
+      "id": 27,
+      "name": "Vida & Çivi & Dübel",
+      "parentId": null
+    },
+    {
+      "id": 28,
+      "name": "Yan Sehpa",
+      "parentId": null
+    },
+    {
+      "id": 29,
+      "name": "Yapıştırıcı ve Bant",
+      "parentId": null
+    },
+    {
+      "id": 30,
+      "name": "Zigon",
+      "parentId": null
+    },
+    {
+      "id": 31,
+      "name": "Zımpara Ucu",
+      "parentId": null
+    },
+    {
+      "id": 32,
       "name": "Çamaşır Sepeti",
+      "parentId": null
+    },
+    {
+      "id": 33,
+      "name": "Çöp Kovası",
       "parentId": null
     }
   ]
